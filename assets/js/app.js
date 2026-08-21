@@ -180,10 +180,10 @@ function onDeleteStdList(ele) {
     onCreateStdList(stdArr)
 }
 
+localStorage.setItem("Name", "Digambar")
 
-
-
-
+let myname = localStorage.getItem("name")
+console.log(myname)
 
 
 
